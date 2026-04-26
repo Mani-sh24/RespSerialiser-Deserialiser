@@ -1,0 +1,12 @@
+# Ignore everything by default
+/*
+
+# Keep the repository files
+!/.gitignore
+!/README.md
+!/deserialiser.cpp
+!/serialiser.cpp
+!/helpers.h
+
+# Allow directories so exceptions work correctly
+!*/
